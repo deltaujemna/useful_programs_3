@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <!-- czerwony okrąg -->
+  <circle cx="200" cy="200" r="180" fill="none" stroke="red" stroke-width="6"/>
+  <!-- niebieski kwadrat wpisany w okrąg (bok = r·√2 ≈ 254) -->
+  <rect x="73" y="73" width="254" height="254" fill="none" stroke="blue" stroke-width="6"/>
+  <!-- napis dokładnie na środku -->
+  <text x="200" y="200" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial, sans-serif" font-size="48" fill="black">Fizyka</text>
+</svg>
