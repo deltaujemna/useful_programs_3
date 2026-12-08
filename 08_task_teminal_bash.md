@@ -2,7 +2,7 @@
 
 ## Zanim rozpoczniesz
 
-Uruchom terminal (`Ctrl+Alt+T`) w systemie Linux, lub poprzez WSL jeśli masz Windowsa, macOS lub GitHub Codespaces. Przejdź do katalogu swojego repozytorium kursu.
+Uruchom terminal (`Ctrl+Alt+T`) w systemie Linux, lub poprzez WSL jeśli masz Windowsa, macOS lub GitHub Codespaces. Kolejnym rozwiązaniem jest użycie strony: [https://webterm.app/en/free-play](https://webterm.app/en/free-play). Przejdź do katalogu swojego repozytorium kursu.
 
 Wpisz w terminalu:
 
@@ -128,29 +128,55 @@ Gwiazdka `*` zastępuje dowolny ciąg znaków w nazwie pliku.
 
 ## Zadanie 4. Wczytywanie danych z pliku i proste obliczenia
 
-Załóżmy, że w eksperymencie zmierzono drogę 20 m w czasie 5 s. Zapisz dane do dwóch plików:
+Załóżmy, że w eksperymencie fizycznym zmierzono drogę 20 m w czasie 5 s. Zapisz dane pomiarowe do dwóch osobnych plików tekstowych, a następnie wykorzystaj je do obliczenia prędkości średniej.
 
-```bash
+**Wszystkie poniższe polecenia wykonuj pojedynczo, zatwierdzając każde klawiszem Enter.**
+
+Zapisz dane do plików:
+
+```
 echo 20 > droga.txt
 echo 5 > czas.txt
 ```
 
-Napisz programik w Teminalu (jako serię poleceń), który wczyta te wartości i obliczy prędkość średnią:
+Sprawdź zawartość utworzonych plików:
 
-```bash
-d=$(<droga.txt)
-t=$(<czas.txt)
+```
+cat droga.txt
+cat czas.txt
+```
+
+Wczytaj zawartość plików do zmiennych `d` oraz `t`:
+
+```
+d=$(cat droga.txt)
+t=$(cat czas.txt)
+```
+
+Sprawdź, czy zmienne zawierają odpowiednie wartości:
+
+```
+echo $d
+echo $t
+```
+
+Oblicz prędkość średnią, korzystając ze wzoru: $v=\frac{d}{t}$:
+
+```
 v=$((d / t))
+```
+
+Wyświetl wynik w terminalu:
+
+```
 echo "Predkosc: $v m/s"
 ```
 
 Oczekiwany wynik:
 
-```text
+```
 Predkosc: 4 m/s
 ```
-
-Operator `<` kieruje zawartość pliku do zmiennej. `$((...))` pozwala wykonać obliczenia na liczbach całkowitych, zaś `echo` wyświetla w terminalu wynik. W tym przypadku prędkość wynosi 4 m/s.
 
 ## Zadanie 5. Czas – opóźnianie wykonywania poleceń
 

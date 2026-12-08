@@ -744,4 +744,4 @@ są w Linuxie dwoma różnymi plikami.
 
 # Zadania
 
-Tak naprawdę naucczenie się pracy w terminalu wymaga praktyki. Zadania przygotowane równolegle do tego bloku pozwolą Ci ćwiczyć polecenia i zrozumieć, jak działa terminal.
+Tak naprawdę nauczenie się pracy w terminalu wymaga praktyki. Zadania przygotowane równolegle do tego bloku pozwolą Ci ćwiczyć polecenia i zrozumieć, jak działa terminal.
