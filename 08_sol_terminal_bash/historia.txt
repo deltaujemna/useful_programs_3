@@ -72,3 +72,24 @@
    72  cat dane.txt
    73  cd ../
    74  history > historia.txt
+   75  cd lista_bash
+   76  pwd
+   77  ls dane
+   78  cat dane/notatka.txt
+   79  cd dane
+   80  head -n 1 notatka.txt > nowa_notatka.txt
+   81  echo "Pomiar numer 1" >> nowa_notatka.txt
+   82  tail -n +2 notatka.txt >> nowa_notatka.txt
+   83  cat nowa_notatka.txt
+   84  mv nowa_notatka.txt notatka.txt
+   85  cat notatka.txt
+   86  cat -n notatka.txt
+   87  cp notatka.txt eksperyment.txt
+   88  cat eksperyment.txt
+   89  cd ..
+   90  pwd
+   91  ls dane/*.txt
+   92  cd ..
+   93  rm -f lista_bash.zip
+   94  zip -r lista_bash.zip lista_bash
+   95  history > historia2.txt
